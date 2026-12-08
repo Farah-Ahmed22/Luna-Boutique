@@ -1,0 +1,115 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Boutique | Fashion & Elegance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="index.html" class="logo">Luna <span>Boutique</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navMenu">
+            <a href="index.html" class="active">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+            <a href="products.html" class="cart-link">
+                🛍 Cart (<span class="cart-count">0</span>)
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO LUNA BOUTIQUE</p>
+            <h1>Discover Your Own Style</h1>
+            <p>
+                Fashion is more than clothing.
+                It's a way to express yourself with elegance and confidence.
+            </p>
+            <a href="products.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section class="section container">
+        <div class="section-heading">
+            <p class="subtitle">OUR COLLECTION</p>
+            <h2>Featured Products</h2>
+            <p>Discover our beautiful collection made for you.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600"
+                     alt="Elegant dress">
+                <div class="product-info">
+                    <h3>Elegant Dress</h3>
+                    <p class="price">$45.00</p>
+                    <button class="btn add-cart"
+                        data-name="Elegant Dress" data-price="45">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+                     alt="Women's handbag">
+                <div class="product-info">
+                    <h3>Classic Handbag</h3>
+                    <p class="price">$35.00</p>
+                    <button class="btn add-cart"
+                        data-name="Classic Handbag" data-price="35">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=600"
+                     alt="Perfume">
+                <div class="product-info">
+                    <h3>Luxury Perfume</h3>
+                    <p class="price">$28.00</p>
+                    <button class="btn add-cart"
+                        data-name="Luxury Perfume" data-price="28">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="center-btn">
+            <a href="products.html" class="btn">View All Products</a>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container">
+            <h2>Why Choose Luna Boutique?</h2>
+            <p>
+                We believe every woman deserves to feel beautiful,
+                confident and special. Discover fashion, beauty
+                and elegance in one place.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Luna Boutique. All Rights Reserved.</p>
+    <p>Fashion & Elegance ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
